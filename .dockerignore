@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.git
+data/*.json
+data/*.log
+README.md
+Dockerfile
+.dockerignore

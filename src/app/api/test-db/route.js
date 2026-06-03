@@ -1,0 +1,19 @@
+import clientPromise from "@/lib/mongodb";
+import { NextResponse } from "next/server";
+
+export async function GET(request) {
+    try {
+        const client = await clientPromise;
+        await client.db("admin").command({ ping: 1 });
+
+        return NextResponse.json({
+            success: true,
+            message: "MongoDB Connected Successfully"
+        });
+    } catch (error) {
+        return NextResponse.json({
+            success: false,
+            error: error.message
+        });
+    }
+}

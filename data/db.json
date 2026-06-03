@@ -1,0 +1,141 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "name": "Sarah Connor (HR/Admin)",
+      "email": "admin@company.com",
+      "password": "$2b$10$s5hervexQJszqubp2B1QLutW49JQUb/0Uj0AR0MGcY7HUH/1Rwzuq",
+      "role": "admin"
+    },
+    {
+      "id": "usr_emp1",
+      "name": "Jane Smith",
+      "email": "employee@company.com",
+      "password": "$2b$10$s5hervexQJszqubp2B1QLuMMmlCRPslM26iufil2pv2OHCzF8XGG.",
+      "role": "employee"
+    },
+    {
+      "id": "usr_emp2",
+      "name": "Bob Miller",
+      "email": "employee2@company.com",
+      "password": "$2b$10$s5hervexQJszqubp2B1QLuMMmlCRPslM26iufil2pv2OHCzF8XGG.",
+      "role": "employee"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_mock_1",
+      "userId": "usr_emp1",
+      "employeeName": "Jane Smith",
+      "category": "Petty Cash",
+      "expenseType": "Food",
+      "date": "2026-05-15",
+      "amount": 45.5,
+      "description": "Team lunch after project planning meeting",
+      "paymentMode": "UPI",
+      "receipt": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 200 200\"><rect width=\"100%\" height=\"100%\" fill=\"%23f1f5f9\"/><text x=\"50%\" y=\"50%\" dominant-baseline=\"middle\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"%2364748b\">Team Lunch Receipt - $45.50</text></svg>",
+      "status": "Approved",
+      "createdAt": "2026-05-15T12:30:00.000Z"
+    },
+    {
+      "id": "exp_mock_2",
+      "userId": "usr_emp2",
+      "employeeName": "Bob Miller",
+      "category": "Petty Cash",
+      "expenseType": "Local Travel",
+      "date": "2026-05-18",
+      "amount": 22,
+      "description": "Cab to client site for troubleshooting",
+      "paymentMode": "Cash",
+      "receipt": null,
+      "status": "Reimbursed",
+      "createdAt": "2026-05-18T09:15:00.000Z"
+    },
+    {
+      "id": "exp_mock_3",
+      "userId": "usr_emp1",
+      "employeeName": "Jane Smith",
+      "category": "Travel",
+      "expenseType": "Train/Flight",
+      "date": "2026-05-20",
+      "amount": 350,
+      "description": "Client visit to Chicago office (Estimate)",
+      "paymentMode": "Card",
+      "receipt": null,
+      "status": "Approved",
+      "travelDetails": {
+        "clientName": "Acme Corporates",
+        "purpose": "Product Demo & Integration discussion",
+        "fromLocation": "New York",
+        "toLocation": "Chicago",
+        "estimatedAmount": 350,
+        "actualAmount": null,
+        "isEstimate": true
+      },
+      "createdAt": "2026-05-20T10:00:00.000Z"
+    },
+    {
+      "id": "exp_mock_4",
+      "userId": "usr_emp2",
+      "employeeName": "Bob Miller",
+      "category": "Travel",
+      "expenseType": "Hotel",
+      "date": "2026-05-25",
+      "amount": 600,
+      "description": "Vendor Summit at TechCorp (Actual)",
+      "paymentMode": "Card",
+      "receipt": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 200 200\"><rect width=\"100%\" height=\"100%\" fill=\"%23f1f5f9\"/><text x=\"50%\" y=\"50%\" dominant-baseline=\"middle\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"%2364748b\">Hotel Receipt - $600</text></svg>",
+      "status": "Pending",
+      "travelDetails": {
+        "clientName": "TechCorp Ltd",
+        "purpose": "Vendor annual presentation",
+        "fromLocation": "Boston",
+        "toLocation": "San Francisco",
+        "estimatedAmount": 500,
+        "actualAmount": 600,
+        "isEstimate": false,
+        "estimateId": "exp_mock_estimate_ref"
+      },
+      "createdAt": "2026-05-25T17:00:00.000Z"
+    },
+    {
+      "id": "exp_mock_estimate_ref",
+      "userId": "usr_emp2",
+      "employeeName": "Bob Miller",
+      "category": "Travel",
+      "expenseType": "Hotel",
+      "date": "2026-05-24",
+      "amount": 500,
+      "description": "Vendor Summit at TechCorp (Estimate)",
+      "paymentMode": "Card",
+      "receipt": null,
+      "status": "Approved",
+      "travelDetails": {
+        "clientName": "TechCorp Ltd",
+        "purpose": "Vendor annual presentation",
+        "fromLocation": "Boston",
+        "toLocation": "San Francisco",
+        "estimatedAmount": 500,
+        "actualAmount": null,
+        "isEstimate": true
+      },
+      "createdAt": "2026-05-24T09:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "usr_emp1",
+      "message": "Your travel estimate of $350.00 for Acme Corporates has been Approved.",
+      "read": false,
+      "createdAt": "2026-05-20T14:30:00.000Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "usr_admin",
+      "message": "Bob Miller submitted actual expenses for TechCorp Ltd. Comparison available.",
+      "read": false,
+      "createdAt": "2026-05-25T17:01:00.000Z"
+    }
+  ]
+}

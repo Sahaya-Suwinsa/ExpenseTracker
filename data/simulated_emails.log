@@ -1,0 +1,56 @@
+
+========================================
+TIMESTAMP: 2026-06-03T11:18:52.602Z
+TO: Sarah Connor (HR/Admin) <admin@company.com>
+SUBJECT: New Expense Submission - Jane Smith
+BODY:
+Hi Sarah Connor (HR/Admin),
+
+New Petty Cash Expense: Jane Smith submitted a $500 entry for Food
+
+Best regards,
+Employee Expense Tracker System
+========================================
+
+
+========================================
+TIMESTAMP: 2026-06-03T11:22:01.425Z
+TO: Sarah Connor (HR/Admin) <admin@company.com>
+SUBJECT: New Expense Submission - Jane Smith
+BODY:
+Hi Sarah Connor (HR/Admin),
+
+New Petty Cash Expense: Jane Smith submitted a $7000 entry for Food
+
+Best regards,
+Employee Expense Tracker System
+========================================
+
+
+========================================
+TIMESTAMP: 2026-06-03T11:25:04.699Z
+TO: Jane Smith <employee@company.com>
+SUBJECT: Expense Status Update: Approved
+BODY:
+Hi Jane Smith,
+
+Your expense entry of $7000 for "hhjjhjhhhj" has been marked as Approved by Sarah Connor (HR/Admin).
+
+Best regards,
+Employee Expense Tracker System
+========================================
+
+
+========================================
+TIMESTAMP: 2026-06-03T11:25:07.112Z
+TO: Jane Smith <employee@company.com>
+SUBJECT: Expense Status Update: Rejected
+BODY:
+Hi Jane Smith,
+
+Your expense entry of $500 for "ijiijj" has been marked as Rejected by Sarah Connor (HR/Admin).
+
+Best regards,
+Employee Expense Tracker System
+========================================
+
